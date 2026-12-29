@@ -1,0 +1,7 @@
+../Core/Src/calc.c:12:13:fail	16	static
+../Core/Src/calc.c:13:13:skipSpaces	4	static
+../Core/Src/calc.c:15:15:parseNumber	32	static
+../Core/Src/calc.c:29:15:parseFactor	24	static
+../Core/Src/calc.c:56:15:parseTerm	24	static
+../Core/Src/calc.c:73:15:parseExpr	16	static
+../Core/Src/calc.c:84:9:calculate	24	static

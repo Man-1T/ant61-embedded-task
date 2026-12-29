@@ -1,0 +1,11 @@
+../Core/Src/main.c:75:6:HAL_CAN_RxFifo0MsgPendingCallback	2
+../Core/Src/main.c:82:6:print	1
+../Core/Src/main.c:88:6:readLine	11
+../Core/Src/main.c:110:9:sendExpression	7
+../Core/Src/main.c:144:5:main	11
+../Core/Src/main.c:251:6:SystemClock_Config	4
+../Core/Src/main.c:305:13:MX_CAN1_Init	2
+../Core/Src/main.c:342:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:375:13:MX_GPIO_Init	1
+../Core/Src/main.c:401:6:HAL_GPIO_EXTI_Callback	2
+../Core/Src/main.c:413:6:Error_Handler	1
